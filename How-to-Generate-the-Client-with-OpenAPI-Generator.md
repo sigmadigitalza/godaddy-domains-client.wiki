@@ -6,7 +6,7 @@ This document serves to outline the basic process of generating a client for an 
 - [OpenAPI Generator Usage](https://openapi-generator.tech/docs/usage/) documentation to better understand the limitations of the tool and as well as available options.
 
 ## Prerequisites
-To generate a new client, you'll need to ensure you have a [JDK](https://www.oracle.com/java/technologies/javase-downloads.html) and [OpenAPI Generator](https://openapi-generator.tech/) installed.
+To generate a new client, you'll need to ensure you have a version of the [JDK](https://www.oracle.com/java/technologies/javase-downloads.html) and [OpenAPI Generator](https://openapi-generator.tech/) installed.
 
 ## Getting Started
 To generate the client, create a directory and navigate into it. You then simply need to run the following command
