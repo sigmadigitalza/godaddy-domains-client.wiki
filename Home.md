@@ -1,1 +1,1 @@
-Welcome to the godaddy-domains-client wiki!
+Find more information on generating clients [here](https://github.com/sigmadigitalza/godaddy-domains-client/wiki/How-to-Generate-the-Client-with-OpenAPI-Generator)
